@@ -1,0 +1,33 @@
+name: Raycast Store screenshots
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Extension source, as submitted in raycast/extensions#34290
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse -b ext/yap-dictation https://github.com/founden-bot/extensions ext
+          cd ext && git sparse-checkout set extensions/yap-dictation && git log -1 --format=%H
+      - name: Demo dictation history (invented, no personal data)
+        run: python3 make-history.py
+      - name: Install Raycast
+        run: brew install --cask raycast
+      - name: Capture
+        run: bash shoot.sh
+      - name: Keep the captures on a branch of this repository
+        if: always()
+        run: |
+          git config user.name founden-bot
+          git config user.email founden-bot@users.noreply.github.com
+          git checkout --orphan "run-${GITHUB_RUN_ID}"
+          git rm -rf --cached . > /dev/null
+          git add -f out
+          git commit -m "Captures of run ${GITHUB_RUN_ID}"
+          git push origin "run-${GITHUB_RUN_ID}"
