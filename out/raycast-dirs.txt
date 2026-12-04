@@ -1,0 +1,24 @@
+/Users/runner/.config/raycast:
+total 0
+drwxr-xr-x  3 runner  staff   96 Dec  4 05:05 .
+drwxr-xr-x  5 runner  staff  160 Dec  4 05:05 ..
+drwxr-xr-x  3 runner  staff   96 Dec  4 05:05 extensions
+
+/Users/runner/Library/Application Support/com.raycast.macos:
+total 11032
+drwxr-xr-x  16 runner  staff      512 Dec  4 05:05 .
+drwx------+ 36 runner  staff     1152 Dec  4 05:08 ..
+drwxr-xr-x   3 runner  staff       96 Dec  4 05:05 NodeJS
+-rw-r--r--@  1 runner  staff       62 Dec  4 05:05 posthog.anonymousId
+drwxr-xr-x   7 runner  staff      224 Dec  4 05:05 posthog.queueFolder
+-rw-r--r--@  1 runner  staff       28 Dec  4 05:05 posthog.registerProperties
+drwxr-xr-x   2 runner  staff       64 Dec  4 05:05 posthog.replayFolder
+-rw-r--r--   1 runner  staff     4096 Dec  4 05:05 raycast-activities-enc.sqlite
+-rw-r--r--   1 runner  staff    32768 Dec  4 05:05 raycast-activities-enc.sqlite-shm
+-rw-r--r--   1 runner  staff   177192 Dec  4 05:05 raycast-activities-enc.sqlite-wal
+-rw-r--r--   1 runner  staff     4096 Dec  4 05:05 raycast-emoji.sqlite
+-rw-r--r--   1 runner  staff    32768 Dec  4 05:05 raycast-emoji.sqlite-shm
+-rw-r--r--   1 runner  staff   774592 Dec  4 05:05 raycast-emoji.sqlite-wal
+-rw-r--r--   1 runner  staff   401408 Dec  4 05:05 raycast-enc.sqlite
+-rw-r--r--   1 runner  staff    32768 Dec  4 05:05 raycast-enc.sqlite-shm
+-rw-r--r--   1 runner  staff  4128272 Dec  4 05:05 raycast-enc.sqlite-wal

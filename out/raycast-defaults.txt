@@ -1,0 +1,30 @@
++ local s=20
++ shift
++ perl -e 'alarm shift; exec @ARGV' 20 defaults read com.raycast.macos
+{
+    aiDynamicPlaceholdersMigrationDate = "2026-12-04 05:05:06 +0000";
+    "amplitudePulseAnalyticsTracker_nextHeartbeatDate" = "2026-12-05 00:00:00 +0000";
+    "commandScheduler_commandRuns" =     {
+    };
+    "database_lastValidAppVersion" = "1.104.39";
+    "database_lastValidOSVersion" = "15.8.2";
+    "floatingNotes_didCreateOnboardingNote" = 1;
+    "floatingNotes_didMigrateFloatingNotesHotkeysAndAliases" = 1;
+    "floatingNotes_didMigrateFloatingNotesRecords" = 1;
+    "mainWindow_isMonitoringGlobalHotkeys" = 1;
+    "onboarding_showTasksProgress" = 1;
+    "raycast-updates-lastAppUpdateCheckDate" = "1796360708.192488";
+    "raycastAI_deviceInfo" = {length = 33, bytes = 0x7b226372 65646974 73223a35 302c2274 ... 69747322 3a35307d };
+    raycastAnonymousId = "FBB05ADF-6816-4ECC-8C2C-8A553E351757";
+    raycastFirstKnownAppVersion = {length = 10, bytes = 0x22312e3130342e333922};
+    raycastInstallationDate = "2026-12-04 05:05:05 +0000";
+    raycastLoginItemAutoInstalled = "2026-12-04 05:05:08 +0000";
+    raycastShouldFollowSystemAppearance = 1;
+    "raycastV2Upgrade_didReportRequiresMacOSUpdate" = 1;
+    showGettingStartedLink = 1;
+    "store_migratedHackerNews" = 1;
+    "store_migratedNative" = 1;
+    "store_migratedReminders" = 1;
+    "subscriptions_active" = 0;
+    useHyperKeyIcon = 0;
+}

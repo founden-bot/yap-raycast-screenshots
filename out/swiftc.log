@@ -1,0 +1,6 @@
++ local s=120
++ shift
++ perl -e 'alarm shift; exec @ARGV' 120 swiftc -O windows.swift -o windows-bin
++ local s=120
++ shift
++ perl -e 'alarm shift; exec @ARGV' 120 swiftc -O display.swift -o display-bin

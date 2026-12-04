@@ -1,0 +1,4 @@
++ local s=40
++ shift
++ perl -e 'alarm shift; exec @ARGV' 40 osascript click.applescript 'Get Started' Continue Next Skip Done Finish 'Not Now' Later 'Maybe Later' 'Start Using Raycast' 'Open Raycast' Close OK
+nothing to click

@@ -1,0 +1,15 @@
++ local s=30
++ shift
++ perl -e 'alarm shift; exec @ARGV' 30 ./display-bin
+800x600 pixels 800x600 60.0Hz usable=true
+960x540 pixels 960x540 60.0Hz usable=true
+1024x576 pixels 1024x576 60.0Hz usable=true
+1024x768 pixels 1024x768 60.0Hz usable=true
+1280x720 pixels 1280x720 60.0Hz usable=true
+1280x960 pixels 1280x960 60.0Hz usable=true
+1344x756 pixels 1344x756 60.0Hz usable=true
+1344x1008 pixels 1344x1008 60.0Hz usable=true
+1600x900 pixels 1600x900 60.0Hz usable=true
+1600x1200 pixels 1600x1200 60.0Hz usable=true
+1920x1080 pixels 1920x1080 60.0Hz usable=true
+640x480 pixels 640x480 60.0Hz usable=false

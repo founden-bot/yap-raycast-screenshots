@@ -1,0 +1,5 @@
++ local s=40
++ shift
++ perl -e 'alarm shift; exec @ARGV' 40 osascript ax.applescript
+WINDOW 
+
