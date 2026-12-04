@@ -1,5 +1,5 @@
 #!/bin/bash
-# Run 3: a virtual Retina display as the main screen, dark appearance, Raycast with the extension loaded through
+# A virtual Retina display as the main screen, Raycast with the extension loaded through
 # `ray develop`, the deeplink prompt pressed, then each Store view captured (screen + every Raycast window) into out/.
 set -x
 mkdir -p out
@@ -13,7 +13,6 @@ shot() {
   t 40 ./ui-bin tree Raycast > "out/$1-tree.txt" 2>&1
 }
 ./ui-bin trusted > out/trusted.txt 2>&1
-defaults write -g AppleInterfaceStyle Dark
 nohup ./vdisplay-bin > out/vdisplay.txt 2>&1 &
 sleep 6
 cat out/vdisplay.txt
@@ -42,8 +41,6 @@ sleep 6; shot 10-search
 ./ui-bin type "build"; sleep 3; shot 12-build
 ./ui-bin key cmda; ./ui-bin key delete; sleep 2
 ./ui-bin key cmdk; sleep 3; shot 13-actions
-./ui-bin key escape; sleep 2; ./ui-bin key escape; sleep 2
-t 20 open -g "raycast://extensions/yapapp/yap-dictation/search-dictations?fallbackText=lisbon"; sleep 6; shot 14-deeplink-text
 ./ui-bin key escape; sleep 2; ./ui-bin key escape; sleep 2
 t 20 open -g "raycast://"; sleep 4; ./ui-bin type "dictation"; sleep 4; shot 15-root
 ./ui-bin key escape; sleep 2
