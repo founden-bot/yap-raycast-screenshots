@@ -1,0 +1,8 @@
+[36minfo[39m  - entry points ["src/search-dictations.tsx","src/paste-last-dictation.ts","src/copy-last-dictation.ts","src/open-yap.ts"]
+[36minfo[39m  - compiled entry points
+[36minfo[39m  - generated extension's TypeScript definitions
+[32mready[39m  - built extension successfully
+[2m[31m05:23:25[39m[22m [31m(node:4129) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)[39m
+[2m[31m05:23:54[39m[22m [31m(node:4129) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)[39m

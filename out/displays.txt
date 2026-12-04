@@ -1,0 +1,8 @@
++ local s=30
++ shift
++ perl -e 'alarm shift; exec @ARGV' 30 ./display-bin retina 2
+retina 2: 1600x1000 (3200x2000) -> 0
++ local s=30
++ shift
++ perl -e 'alarm shift; exec @ARGV' 30 ./display-bin main 2
+main 2 -> 0

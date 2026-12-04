@@ -1,0 +1,4 @@
++ local s=20
++ shift
++ perl -e 'alarm shift; exec @ARGV' 20 ./ui-bin press Raycast 'Always Open Command'
+press Always Open Command -> 0 at (0.0, 0.0, 0.0, 0.0)

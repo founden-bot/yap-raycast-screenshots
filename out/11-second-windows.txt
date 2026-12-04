@@ -1,0 +1,16 @@
++ local s=20
++ shift
++ perl -e 'alarm shift; exec @ARGV' 20 ./windows-bin
+70	Window Server	StatusIndicator	2147483630	3369,3,10,18
+69	Window Server	StatusIndicator	2147483630	1449,3,10,18
+37	Control Center		25	3348,0,34,24
+35	Control Center		25	3382,0,138,24
+33	Spotlight		25	3317,0,31,24
+21	Spotlight	Item-0	25	1397,0,31,24
+12	Control Center	BentoBox	25	1428,0,34,24
+11	Control Center	Clock	25	1462,0,138,24
+23	Window Server	Menubar	24	1600,0,1920,24
+18	Window Server	Menubar	24	0,0,1600,24
+7	Dock	Dock	20	0,0,1600,1000
+44	Raycast		8	425,142,750,474
+45	Raycast		0	145,51,1310,800
