@@ -5,7 +5,7 @@ permissions:
 jobs:
   shots:
     runs-on: macos-15
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,6 +20,7 @@ jobs:
       - name: Install Raycast
         run: brew install --cask raycast
       - name: Capture
+        timeout-minutes: 30
         run: bash shoot.sh
       - name: Keep the captures on a branch of this repository
         if: always()
