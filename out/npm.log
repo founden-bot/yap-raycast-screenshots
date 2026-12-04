@@ -1,0 +1,7 @@
++ cd ext/extensions/yap-dictation
++ t 300 npm ci --no-audit --no-fund
++ local s=300
++ shift
++ perl -e 'alarm shift; exec @ARGV' 300 npm ci --no-audit --no-fund
+
+added 230 packages in 4s

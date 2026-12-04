@@ -1,0 +1,43 @@
++ local s=30
++ shift
++ perl -e 'alarm shift; exec @ARGV' 30 ./display-bin list
+display 1 main=true bounds=(0.0, 0.0, 1920.0, 1080.0) current=1920x1080 px 1920x1080
+  800x600 px 800x600 usable=true
+  960x540 px 960x540 usable=true
+  1024x576 px 1024x576 usable=true
+  1024x768 px 1024x768 usable=true
+  1280x720 px 1280x720 usable=true
+  1280x960 px 1280x960 usable=true
+  1344x756 px 1344x756 usable=true
+  1344x1008 px 1344x1008 usable=true
+  1600x900 px 1600x900 usable=true
+  1600x1200 px 1600x1200 usable=true
+  1920x1080 px 1920x1080 usable=true
+  640x480 px 640x480 usable=false
+display 2 main=false bounds=(-1600.0, 0.0, 1600.0, 1000.0) current=1600x1000 px 3200x2000
+  800x500 px 800x500 usable=true
+  800x600 px 1600x1200 usable=true
+  800x600 px 800x600 usable=true
+  960x600 px 1920x1200 usable=true
+  1024x640 px 1024x640 usable=true
+  1024x768 px 1024x768 usable=true
+  1280x800 px 1280x800 usable=true
+  1280x960 px 1280x960 usable=true
+  1344x840 px 1344x840 usable=true
+  1344x1008 px 1344x1008 usable=true
+  1600x1000 px 3200x2000 usable=true
+  1600x1000 px 1600x1000 usable=true
+  1600x1200 px 1600x1200 usable=true
+  1920x1200 px 1920x1200 usable=true
+  3200x2000 px 3200x2000 usable=true
+  400x300 px 800x600 usable=false
+  512x320 px 1024x640 usable=false
+  512x384 px 1024x768 usable=false
+  640x400 px 1280x800 usable=false
+  640x480 px 1280x960 usable=false
+  640x480 px 640x480 usable=false
+  672x420 px 1344x840 usable=false
+  672x504 px 1344x1008 usable=false
+  800x500 px 1600x1000 usable=false
+  800x500 px 1600x1000 usable=false
+  1600x1000 px 1600x1000 usable=false

@@ -1,0 +1,12 @@
++ local s=180
++ shift
++ perl -e 'alarm shift; exec @ARGV' 180 swiftc -O windows.swift -o windows-bin
++ local s=180
++ shift
++ perl -e 'alarm shift; exec @ARGV' 180 swiftc -O display.swift -o display-bin
++ local s=180
++ shift
++ perl -e 'alarm shift; exec @ARGV' 180 swiftc -O ui.swift -o ui-bin
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 clang -O -fobjc-arc -framework Foundation -framework CoreGraphics vdisplay.m -o vdisplay-bin
