@@ -1,0 +1,6 @@
+23	Window Server	StatusIndicator	2147483630	873,3,10,18
+19	Spotlight	Item-0	25	821,0,31,24
+21	Control Center	BentoBox	25	852,0,34,24
+20	Control Center	Clock	25	886,0,138,24
+15	Window Server	Menubar	24	0,0,1024,24
+7	Dock	Dock	20	0,0,1024,768
